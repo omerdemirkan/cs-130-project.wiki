@@ -1,12 +1,10 @@
-[web](../README.md) / [Modules](../modules.md) / pages
-
 # Module: pages
 
 ## Table of contents
 
 ### Variables
 
-- [default](pages.md#default)
+- [default](../wiki/pages#default)
 
 ## Variables
 

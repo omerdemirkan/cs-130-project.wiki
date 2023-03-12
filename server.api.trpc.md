@@ -1,18 +1,16 @@
-[web](../README.md) / [Modules](../modules.md) / server/api/trpc
-
 # Module: server/api/trpc
 
 ## Table of contents
 
 ### Variables
 
-- [protectedProcedure](server_api_trpc.md#protectedprocedure)
-- [publicProcedure](server_api_trpc.md#publicprocedure)
+- [protectedProcedure](../wiki/server.api.trpc#protectedprocedure)
+- [publicProcedure](../wiki/server.api.trpc#publicprocedure)
 
 ### Functions
 
-- [createTRPCContext](server_api_trpc.md#createtrpccontext)
-- [createTRPCRouter](server_api_trpc.md#createtrpcrouter)
+- [createTRPCContext](../wiki/server.api.trpc#createtrpccontext)
+- [createTRPCRouter](../wiki/server.api.trpc#createtrpcrouter)
 
 ## Variables
 

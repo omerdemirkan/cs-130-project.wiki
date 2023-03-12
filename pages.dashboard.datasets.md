@@ -1,13 +1,11 @@
-[web](../README.md) / [Modules](../modules.md) / pages/dashboard/datasets
-
 # Module: pages/dashboard/datasets
 
 ## Table of contents
 
 ### Functions
 
-- [CreateDatasetModal](pages_dashboard_datasets.md#createdatasetmodal)
-- [default](pages_dashboard_datasets.md#default)
+- [CreateDatasetModal](../wiki/pages.dashboard.datasets#createdatasetmodal)
+- [default](../wiki/pages.dashboard.datasets#default)
 
 ## Functions
 

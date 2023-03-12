@@ -1,12 +1,10 @@
-[web](../README.md) / [Modules](../modules.md) / server/auth
-
 # Module: server/auth
 
 ## Table of contents
 
 ### Functions
 
-- [getServerAuthSession](server_auth.md#getserverauthsession)
+- [getServerAuthSession](../wiki/server.auth#getserverauthsession)
 
 ## Functions
 

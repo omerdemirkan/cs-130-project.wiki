@@ -1,12 +1,10 @@
-[web](../README.md) / [Modules](../modules.md) / client/store/editor
-
 # Module: client/store/editor
 
 ## Table of contents
 
 ### Functions
 
-- [useSparqlEditorStore](client_store_editor.md#usesparqleditorstore)
+- [useSparqlEditorStore](../wiki/client.store.editor#usesparqleditorstore)
 
 ## Functions
 

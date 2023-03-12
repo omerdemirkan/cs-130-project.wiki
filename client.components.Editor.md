@@ -1,12 +1,10 @@
-[web](../README.md) / [Modules](../modules.md) / client/components/Editor
-
 # Module: client/components/Editor
 
 ## Table of contents
 
 ### Functions
 
-- [Editor](client_components_Editor.md#editor)
+- [Editor](../wiki/client.components.Editor#editor)
 
 ## Functions
 

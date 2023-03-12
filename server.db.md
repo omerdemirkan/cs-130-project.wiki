@@ -1,12 +1,10 @@
-[web](../README.md) / [Modules](../modules.md) / server/db
-
 # Module: server/db
 
 ## Table of contents
 
 ### Variables
 
-- [prisma](server_db.md#prisma)
+- [prisma](../wiki/server.db#prisma)
 
 ## Variables
 

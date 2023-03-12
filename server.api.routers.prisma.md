@@ -1,12 +1,10 @@
-[web](../README.md) / [Modules](../modules.md) / server/api/routers/prisma
-
 # Module: server/api/routers/prisma
 
 ## Table of contents
 
 ### Variables
 
-- [prismaRouter](server_api_routers_prisma.md#prismarouter)
+- [prismaRouter](../wiki/server.api.routers.prisma#prismarouter)
 
 ## Variables
 

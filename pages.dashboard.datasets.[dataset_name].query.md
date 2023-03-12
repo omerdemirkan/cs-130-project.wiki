@@ -1,14 +1,12 @@
-[web](../README.md) / [Modules](../modules.md) / pages/dashboard/datasets/[dataset\_name]/query
-
 # Module: pages/dashboard/datasets/[dataset\_name]/query
 
 ## Table of contents
 
 ### Functions
 
-- [EditorDrawer](pages_dashboard_datasets__dataset_name__query.md#editordrawer)
-- [SearchBar](pages_dashboard_datasets__dataset_name__query.md#searchbar)
-- [default](pages_dashboard_datasets__dataset_name__query.md#default)
+- [EditorDrawer](../wiki/pages.dashboard.datasets.%5Bdataset_name%5D.query#editordrawer)
+- [SearchBar](../wiki/pages.dashboard.datasets.%5Bdataset_name%5D.query#searchbar)
+- [default](../wiki/pages.dashboard.datasets.%5Bdataset_name%5D.query#default)
 
 ## Functions
 

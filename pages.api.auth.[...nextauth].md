@@ -1,13 +1,11 @@
-[web](../README.md) / [Modules](../modules.md) / pages/api/auth/[...nextauth]
-
 # Module: pages/api/auth/[...nextauth]
 
 ## Table of contents
 
 ### Variables
 
-- [authOptions](pages_api_auth_____nextauth_.md#authoptions)
-- [default](pages_api_auth_____nextauth_.md#default)
+- [authOptions](../wiki/pages.api.auth.%5B...nextauth%5D#authoptions)
+- [default](../wiki/pages.api.auth.%5B...nextauth%5D#default)
 
 ## Variables
 

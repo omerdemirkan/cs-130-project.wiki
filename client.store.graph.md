@@ -1,18 +1,16 @@
-[web](../README.md) / [Modules](../modules.md) / client/store/graph
-
 # Module: client/store/graph
 
 ## Table of contents
 
 ### Type Aliases
 
-- [GraphEdge](client_store_graph.md#graphedge)
-- [GraphNode](client_store_graph.md#graphnode)
+- [GraphEdge](../wiki/client.store.graph#graphedge)
+- [GraphNode](../wiki/client.store.graph#graphnode)
 
 ### Functions
 
-- [processFusekiExpansionQueryResults](client_store_graph.md#processfusekiexpansionqueryresults)
-- [useGraphStore](client_store_graph.md#usegraphstore)
+- [processFusekiExpansionQueryResults](../wiki/client.store.graph#processfusekiexpansionqueryresults)
+- [useGraphStore](../wiki/client.store.graph#usegraphstore)
 
 ## Type Aliases
 
@@ -43,7 +41,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `fusekiObjectType` | [`FusekiObjectType`](utils_fuseki.md#fusekiobjecttype) |
+| `fusekiObjectType` | [`FusekiObjectType`](../wiki/utils.fuseki#fusekiobjecttype) |
 | `id` | `string` |
 | `label` | `string` |
 
@@ -62,9 +60,9 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `«destructured»` | `Object` |
-| › `existingEdges?` | [`GraphEdge`](client_store_graph.md#graphedge)[] |
-| › `existingNodes?` | [`GraphNode`](client_store_graph.md#graphnode)[] |
-| › `fusekiQueryResult` | [`FusekiExpansionQueryResults`](utils_fuseki.md#fusekiexpansionqueryresults) |
+| › `existingEdges?` | [`GraphEdge`](../wiki/client.store.graph#graphedge)[] |
+| › `existingNodes?` | [`GraphNode`](../wiki/client.store.graph#graphnode)[] |
+| › `fusekiQueryResult` | [`FusekiExpansionQueryResults`](../wiki/utils.fuseki#fusekiexpansionqueryresults) |
 
 #### Returns
 
@@ -72,8 +70,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `newEdges` | [`GraphEdge`](client_store_graph.md#graphedge)[] |
-| `newNodes` | [`GraphNode`](client_store_graph.md#graphnode)[] |
+| `newEdges` | [`GraphEdge`](../wiki/client.store.graph#graphedge)[] |
+| `newNodes` | [`GraphNode`](../wiki/client.store.graph#graphnode)[] |
 
 #### Defined in
 

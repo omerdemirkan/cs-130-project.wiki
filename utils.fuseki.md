@@ -1,24 +1,22 @@
-[web](../README.md) / [Modules](../modules.md) / utils/fuseki
-
 # Module: utils/fuseki
 
 ## Table of contents
 
 ### Classes
 
-- [FusekiService](../classes/utils_fuseki.FusekiService.md)
+- [FusekiService](../wiki/utils.fuseki.FusekiService)
 
 ### Interfaces
 
-- [FusekiQueryResult](../interfaces/utils_fuseki.FusekiQueryResult.md)
+- [FusekiQueryResult](../wiki/utils.fuseki.FusekiQueryResult)
 
 ### Type Aliases
 
-- [FusekiExpansionQueryBindings](utils_fuseki.md#fusekiexpansionquerybindings)
-- [FusekiExpansionQueryResults](utils_fuseki.md#fusekiexpansionqueryresults)
-- [FusekiObjectType](utils_fuseki.md#fusekiobjecttype)
-- [FusekiQueryBinding](utils_fuseki.md#fusekiquerybinding)
-- [FusekiQueryBindings](utils_fuseki.md#fusekiquerybindings)
+- [FusekiExpansionQueryBindings](../wiki/utils.fuseki#fusekiexpansionquerybindings)
+- [FusekiExpansionQueryResults](../wiki/utils.fuseki#fusekiexpansionqueryresults)
+- [FusekiObjectType](../wiki/utils.fuseki#fusekiobjecttype)
+- [FusekiQueryBinding](../wiki/utils.fuseki#fusekiquerybinding)
+- [FusekiQueryBindings](../wiki/utils.fuseki#fusekiquerybindings)
 
 ## Type Aliases
 
@@ -30,9 +28,9 @@
 
 | Name | Type |
 | :------ | :------ |
-| `object` | [`FusekiQueryBinding`](utils_fuseki.md#fusekiquerybinding) |
-| `predicate` | [`FusekiQueryBinding`](utils_fuseki.md#fusekiquerybinding) |
-| `subject` | [`FusekiQueryBinding`](utils_fuseki.md#fusekiquerybinding) |
+| `object` | [`FusekiQueryBinding`](../wiki/utils.fuseki#fusekiquerybinding) |
+| `predicate` | [`FusekiQueryBinding`](../wiki/utils.fuseki#fusekiquerybinding) |
+| `subject` | [`FusekiQueryBinding`](../wiki/utils.fuseki#fusekiquerybinding) |
 
 #### Defined in
 
@@ -50,8 +48,8 @@ ___
 | :------ | :------ |
 | `head` | { `vars`: `string`[]  } |
 | `head.vars` | `string`[] |
-| `results` | { `bindings`: [`FusekiExpansionQueryBindings`](utils_fuseki.md#fusekiexpansionquerybindings)[]  } |
-| `results.bindings` | [`FusekiExpansionQueryBindings`](utils_fuseki.md#fusekiexpansionquerybindings)[] |
+| `results` | { `bindings`: [`FusekiExpansionQueryBindings`](../wiki/utils.fuseki#fusekiexpansionquerybindings)[]  } |
+| `results.bindings` | [`FusekiExpansionQueryBindings`](../wiki/utils.fuseki#fusekiexpansionquerybindings)[] |
 
 #### Defined in
 
@@ -78,7 +76,7 @@ ___
 | Name | Type |
 | :------ | :------ |
 | `datatype?` | `string` |
-| `type` | [`FusekiObjectType`](utils_fuseki.md#fusekiobjecttype) |
+| `type` | [`FusekiObjectType`](../wiki/utils.fuseki#fusekiobjecttype) |
 | `value` | `string` |
 
 #### Defined in
@@ -93,7 +91,7 @@ ___
 
 #### Index signature
 
-▪ [key: `string`]: [`FusekiQueryBinding`](utils_fuseki.md#fusekiquerybinding)
+▪ [key: `string`]: [`FusekiQueryBinding`](../wiki/utils.fuseki#fusekiquerybinding)
 
 #### Defined in
 

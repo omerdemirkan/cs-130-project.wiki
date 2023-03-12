@@ -1,15 +1,13 @@
-[web](../README.md) / [Modules](../modules.md) / [utils/fuseki](../modules/utils_fuseki.md) / FusekiQueryResult
-
 # Interface: FusekiQueryResult
 
-[utils/fuseki](../modules/utils_fuseki.md).FusekiQueryResult
+[utils/fuseki](../wiki/utils.fuseki).FusekiQueryResult
 
 ## Table of contents
 
 ### Properties
 
-- [head](utils_fuseki.FusekiQueryResult.md#head)
-- [results](utils_fuseki.FusekiQueryResult.md#results)
+- [head](../wiki/utils.fuseki.FusekiQueryResult#head)
+- [results](../wiki/utils.fuseki.FusekiQueryResult#results)
 
 ## Properties
 
@@ -37,7 +35,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `bindings` | [`FusekiQueryBindings`](../modules/utils_fuseki.md#fusekiquerybindings)[] |
+| `bindings` | [`FusekiQueryBindings`](../wiki/utils.fuseki#fusekiquerybindings)[] |
 
 #### Defined in
 

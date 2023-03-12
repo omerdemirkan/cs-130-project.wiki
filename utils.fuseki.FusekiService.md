@@ -1,40 +1,38 @@
-[web](../README.md) / [Modules](../modules.md) / [utils/fuseki](../modules/utils_fuseki.md) / FusekiService
-
 # Class: FusekiService
 
-[utils/fuseki](../modules/utils_fuseki.md).FusekiService
+[utils/fuseki](../wiki/utils.fuseki).FusekiService
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](utils_fuseki.FusekiService.md#constructor)
+- [constructor](../wiki/utils.fuseki.FusekiService#constructor)
 
 ### Properties
 
-- [isOffline](utils_fuseki.FusekiService.md#isoffline)
-- [pathname](utils_fuseki.FusekiService.md#pathname)
+- [isOffline](../wiki/utils.fuseki.FusekiService#isoffline)
+- [pathname](../wiki/utils.fuseki.FusekiService#pathname)
 
 ### Methods
 
-- [backupDataset](utils_fuseki.FusekiService.md#backupdataset)
-- [countGraphsTriples](utils_fuseki.FusekiService.md#countgraphstriples)
-- [createDataset](utils_fuseki.FusekiService.md#createdataset)
-- [deleteDataset](utils_fuseki.FusekiService.md#deletedataset)
-- [expansionQueryDataset](utils_fuseki.FusekiService.md#expansionquerydataset)
-- [fetchGraph](utils_fuseki.FusekiService.md#fetchgraph)
-- [getAsObjectExpansionQuery](utils_fuseki.FusekiService.md#getasobjectexpansionquery)
-- [getAsSubjectExpansionQuery](utils_fuseki.FusekiService.md#getassubjectexpansionquery)
-- [getDatasetSize](utils_fuseki.FusekiService.md#getdatasetsize)
-- [getDatasetStats](utils_fuseki.FusekiService.md#getdatasetstats)
-- [getFusekiUploadUrl](utils_fuseki.FusekiService.md#getfusekiuploadurl)
-- [getFusekiUrl](utils_fuseki.FusekiService.md#getfusekiurl)
-- [getNodeQueryStrRepresentation](utils_fuseki.FusekiService.md#getnodequerystrrepresentation)
-- [getServerData](utils_fuseki.FusekiService.md#getserverdata)
-- [getServerStatus](utils_fuseki.FusekiService.md#getserverstatus)
-- [getTasks](utils_fuseki.FusekiService.md#gettasks)
-- [queryDataset](utils_fuseki.FusekiService.md#querydataset)
-- [saveGraph](utils_fuseki.FusekiService.md#savegraph)
+- [backupDataset](../wiki/utils.fuseki.FusekiService#backupdataset)
+- [countGraphsTriples](../wiki/utils.fuseki.FusekiService#countgraphstriples)
+- [createDataset](../wiki/utils.fuseki.FusekiService#createdataset)
+- [deleteDataset](../wiki/utils.fuseki.FusekiService#deletedataset)
+- [expansionQueryDataset](../wiki/utils.fuseki.FusekiService#expansionquerydataset)
+- [fetchGraph](../wiki/utils.fuseki.FusekiService#fetchgraph)
+- [getAsObjectExpansionQuery](../wiki/utils.fuseki.FusekiService#getasobjectexpansionquery)
+- [getAsSubjectExpansionQuery](../wiki/utils.fuseki.FusekiService#getassubjectexpansionquery)
+- [getDatasetSize](../wiki/utils.fuseki.FusekiService#getdatasetsize)
+- [getDatasetStats](../wiki/utils.fuseki.FusekiService#getdatasetstats)
+- [getFusekiUploadUrl](../wiki/utils.fuseki.FusekiService#getfusekiuploadurl)
+- [getFusekiUrl](../wiki/utils.fuseki.FusekiService#getfusekiurl)
+- [getNodeQueryStrRepresentation](../wiki/utils.fuseki.FusekiService#getnodequerystrrepresentation)
+- [getServerData](../wiki/utils.fuseki.FusekiService#getserverdata)
+- [getServerStatus](../wiki/utils.fuseki.FusekiService#getserverstatus)
+- [getTasks](../wiki/utils.fuseki.FusekiService#gettasks)
+- [queryDataset](../wiki/utils.fuseki.FusekiService#querydataset)
+- [saveGraph](../wiki/utils.fuseki.FusekiService#savegraph)
 
 ## Constructors
 
@@ -159,7 +157,7 @@ ___
 
 ### expansionQueryDataset
 
-▸ **expansionQueryDataset**(`«destructured»`): `Promise`<[`FusekiExpansionQueryResults`](../modules/utils_fuseki.md#fusekiexpansionqueryresults)\>
+▸ **expansionQueryDataset**(`«destructured»`): `Promise`<[`FusekiExpansionQueryResults`](../wiki/utils.fuseki#fusekiexpansionqueryresults)\>
 
 #### Parameters
 
@@ -167,11 +165,11 @@ ___
 | :------ | :------ |
 | `«destructured»` | `Object` |
 | › `datasetName` | `string` |
-| › `expansionNode` | [`GraphNode`](../modules/client_store_graph.md#graphnode) |
+| › `expansionNode` | [`GraphNode`](../wiki/client.store.graph#graphnode) |
 
 #### Returns
 
-`Promise`<[`FusekiExpansionQueryResults`](../modules/utils_fuseki.md#fusekiexpansionqueryresults)\>
+`Promise`<[`FusekiExpansionQueryResults`](../wiki/utils.fuseki#fusekiexpansionqueryresults)\>
 
 #### Defined in
 
@@ -208,7 +206,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `expansionNode` | [`GraphNode`](../modules/client_store_graph.md#graphnode) |
+| `expansionNode` | [`GraphNode`](../wiki/client.store.graph#graphnode) |
 
 #### Returns
 
@@ -228,7 +226,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `expansionNode` | [`GraphNode`](../modules/client_store_graph.md#graphnode) |
+| `expansionNode` | [`GraphNode`](../wiki/client.store.graph#graphnode) |
 
 #### Returns
 
@@ -329,7 +327,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `expansionNode` | [`GraphNode`](../modules/client_store_graph.md#graphnode) |
+| `expansionNode` | [`GraphNode`](../wiki/client.store.graph#graphnode) |
 
 #### Returns
 
@@ -385,7 +383,7 @@ ___
 
 ### queryDataset
 
-▸ **queryDataset**(`«destructured»`): `Promise`<[`FusekiQueryResult`](../interfaces/utils_fuseki.FusekiQueryResult.md)\>
+▸ **queryDataset**(`«destructured»`): `Promise`<[`FusekiQueryResult`](../wiki/utils.fuseki.FusekiQueryResult)\>
 
 #### Parameters
 
@@ -397,7 +395,7 @@ ___
 
 #### Returns
 
-`Promise`<[`FusekiQueryResult`](../interfaces/utils_fuseki.FusekiQueryResult.md)\>
+`Promise`<[`FusekiQueryResult`](../wiki/utils.fuseki.FusekiQueryResult)\>
 
 #### Defined in
 

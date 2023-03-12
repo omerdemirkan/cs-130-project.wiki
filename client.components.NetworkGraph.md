@@ -1,12 +1,10 @@
-[web](../README.md) / [Modules](../modules.md) / client/components/NetworkGraph
-
 # Module: client/components/NetworkGraph
 
 ## Table of contents
 
 ### Functions
 
-- [NetworkGraph](client_components_NetworkGraph.md#networkgraph)
+- [NetworkGraph](../wiki/client.components.NetworkGraph#networkgraph)
 
 ## Functions
 
