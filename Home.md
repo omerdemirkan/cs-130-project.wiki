@@ -43,6 +43,7 @@ npm install
 
 In your local repository under **web**, you will see a file **'.env.example'**. Rename the file to **'env'**. To setup
 your environment variables, please visit the [GitHub Developer webiste](https://github.com/settings/applications/new) to get these details.
+The following is a sample form:
 
 ![image](https://user-images.githubusercontent.com/78317450/225576522-c86a2af0-53eb-423c-9d7e-d1870ec828bc.png)
 
