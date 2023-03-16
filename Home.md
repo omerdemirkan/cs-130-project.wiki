@@ -41,13 +41,13 @@ npm install
 
 **3.** Updating your environment variables.
 
-In your local repository under **web**, you will see a file **.env.example**. Rename the file to **env**. To setup
+In your local repository under **web**, you will see a file **'.env.example'**. Rename the file to **'env'**. To setup
 your environment variables, please visit the [GitHub Developer webiste](https://github.com/settings/applications/new) to get these details.
 
 ![image](https://user-images.githubusercontent.com/78317450/225576522-c86a2af0-53eb-423c-9d7e-d1870ec828bc.png)
 
 After completing the form, you will be navigated to the application where you see your Client ID as well as being able to generate your Client secrets.
-Note each down and in your **.env** file, add the following fields into your file with their respective values:
+Note each down and in your **'.env'** file, add the following fields into your file with their respective values:
 
 ![image](https://user-images.githubusercontent.com/78317450/225556048-5665c0ef-0b04-4d6f-b99c-b74ef30c0aff.png)
 
@@ -62,8 +62,8 @@ Under **web**, navigate to the **prisma** directory and push the Prisma schema s
 npx prisma db push
 ```
 
-**5.** Navigate back up to your **web** directory. We have successfully setup the local environment and can start working
-with the visualizing tool by compiling the assets.
+**5.** We have successfully setup the local environment and can start working
+with the visualizing tool by compiling the assets. Navigate back up to your **web** directory.
 
 ```bash
 npm run dev
@@ -80,8 +80,8 @@ be sent to the following page:
 
 
 ### 1. Creating your dataset
-In your local repository, we have provided a test dataset for you. The following tutorial will use that dataset named **test.ttl**
-Start by clicking on *Create new dataset* on the webpage. You will be prompted to give a name to the dataset.
+In your local repository, we have provided a test dataset for you. The following tutorial will use that dataset named **'test.ttl'**.
+Start by clicking on **Create new dataset** on the webpage. You will be prompted to give a name to the dataset.
 
 ![image](https://user-images.githubusercontent.com/78317450/225578154-872d9b8c-3c58-45d5-b842-3a1a7cd37aee.png)
 
