@@ -3,21 +3,8 @@
 
 ## Table of contents
 
-- <a href="#about">The T3 Stack</a>
 - <a href="#getting-started">Getting Started</a>
 - <a href="#using-app">Using the App</a>
-
-<h2 id="about">The T3 Stack</h2>
-
-The _"T3 Stack"_ is a web development stack made by [Theo](https://twitter.com/t3dotgg) focused on **simplicity**, **modularity**, and **full-stack typesafety**. It consists of:
-
-- [Next.js](https://nextjs.org)
-- [tRPC](https://trpc.io)
-- [Tailwind CSS](https://tailwindcss.com)
-- [TypeScript](https://typescriptlang.org)
-- [Prisma](https://prisma.io)
-- [NextAuth.js](https://next-auth.js.org)
-
 
 <h2 id="getting-started">Getting Started</h2>
 
