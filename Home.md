@@ -107,7 +107,7 @@ We will first load our **test.ttl** by dragging the file to the area to upload.
 
 
 Once you have uploaded the file, we can search through the dataset using the **search bar**.
-Our sample input will be **200**
+Our sample input will be **200**.
 
 
 ![image](https://user-images.githubusercontent.com/78317450/225578671-06c2f6f2-364a-4f5f-b4b7-401acc2c8a98.png)
@@ -117,7 +117,7 @@ We see a node show up on the webpage. We can see the neighboring nodes by left-c
 done recursively until a node no loner has any neighboring nodes to be expanded. Here, we clicked on **node 200**, then
 **node 124**.
 
-You can make the visualized nodes smaller or larger with the command **Ctrl/Cmd + ScrollUp/ScrollDown**
+You can make the visualized nodes smaller or larger with the command **Ctrl/Cmd + ScrollUp/ScrollDown**.
 
 
 ![image](https://user-images.githubusercontent.com/78317450/225578890-ec811b15-61a9-4198-ae1d-59d18a32b192.png)
