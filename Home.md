@@ -46,10 +46,12 @@ your environment variables, please visit the [GitHub Developer webiste](https://
 
 ![image](https://user-images.githubusercontent.com/78317450/225576522-c86a2af0-53eb-423c-9d7e-d1870ec828bc.png)
 
-After completing the form, you will be navigated to the application where you see your Client ID as well as being able to generate your Client secrets
+After completing the form, you will be navigated to the application where you see your Client ID as well as being able to generate your Client secrets.
 Note each down and in your **.env** file, add the following fields into your file with their respective values:
 
 ![image](https://user-images.githubusercontent.com/78317450/225556048-5665c0ef-0b04-4d6f-b99c-b74ef30c0aff.png)
+
+You may delete the Discord fields as they are unnecessary for this deployment.
 
 **4.** Updating your database via Prisma.
 Under **web**, navigate to the **prisma** directory and push the Prisma schema state to the database.
