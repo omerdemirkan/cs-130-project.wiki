@@ -21,7 +21,7 @@ The _"T3 Stack"_ is a web development stack made by [Theo](https://twitter.com/t
 
 <h2 id="getting-started">Getting Started</h2>
 
-This user manual will focus on using the Node Package Manager using **npm** and **npx**, but substitutes such as **yarn** are also usable.
+This user manual will focus on using the Node Package Manager using **npm** and **npx**, but substitutes such as **yarn** are also possible.
 
 **1.**  To start, clone the current repository onto your local device or whichever device you wish to run this application under.
 
