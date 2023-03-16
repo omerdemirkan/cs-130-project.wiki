@@ -41,7 +41,7 @@ Note each down and in your **'.env'** file, add the following fields into your f
 
 You may delete the Discord fields as they are unnecessary for this deployment.
 
-**4.** Updating your database via Prisma.
+**4.** Update the database via Prisma.
 Under **web**, navigate to the **prisma** directory and push the Prisma schema state to the database.
 
 ### npx
