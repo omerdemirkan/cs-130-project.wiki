@@ -51,7 +51,7 @@ npx prisma db push
 ```
 
 **5.** We have successfully setup the local environment and can start working
-with the visualizing tool by compiling the assets. Navigate back up to your **web** directory.
+with the visualizing tool by compiling the assets. Navigate back up to the **web** directory.
 
 ```bash
 npm run dev
