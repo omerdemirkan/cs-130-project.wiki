@@ -87,7 +87,7 @@ You will be met with an updated webpage:
 
 ### 2. Interacting with the dataset
 You will see that we have the following functionalities, **a search bar**, **Write SPARQL Query**, and **Share graph** in the query interface.
-We will first load our **test.ttl** by dragging the file to the area to upload. 
+We will first load our **'test.ttl'** by dragging the file to the area to upload. 
 
 
 ![image](https://user-images.githubusercontent.com/78317450/225567865-0fcb5019-2dab-4eba-9605-bfc0359c2903.png)
