@@ -145,7 +145,7 @@ If we wish to share our visualized expansion of nodes, e can click on **Share Gr
 This will copy the URL of the graph onto our clipboard. We can now share this URL with
 any user by providing them with the URL.
 
-Here is the shared [epanded graph](http://localhost:3000/dashboard/datasets/test/clfawx6kk00047kr8emj9lybn):
+Here is the shared expanded graph:
 
 ![image](https://user-images.githubusercontent.com/78317450/225575419-e3360f25-8fbf-4867-a6b7-31feef0b131b.png)
 
